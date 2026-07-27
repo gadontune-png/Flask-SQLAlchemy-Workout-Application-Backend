@@ -173,30 +173,6 @@ Content-Type: application/json
 - `order` (Integer, not null, default 0)
 - `created_at` (DateTime)
 
-## Project Structure
-
-```
-.
-├── app/
-│   ├── __init__.py
-│   ├── extensions.py
-│   ├── models/
-│   │   └── __init__.py
-│   ├── schemas/
-│   │   └── __init__.py
-│   └── routes/
-│       ├── __init__.py
-│       ├── workouts.py
-│       ├── exercises.py
-│       └── workout_exercises.py
-├── config.py
-├── app.py
-├── seed.py
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
-
 ## Running Tests
 
 ```bash
